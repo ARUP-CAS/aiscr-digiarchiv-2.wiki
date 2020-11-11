@@ -6,13 +6,26 @@ SOLR 8.1
 Tomcat 9
 
 ## Indexace  
+Pro indexace prekaldu aplikace pouziva generovane csv soubory dostupne na serveru  
+/api/index/translations  
+
+Pro indexace entit aplikace pouziva OAI API AMCR.
+Full index:  
+/api/index/full  
+
+Indexace entit  
+/api/index/entities  
+
+Indexace urcite entity  
+/api/index/nazev_entity (napriklad /api/index/dokument)  
+
 
 ## Konfigurace
 ### Server
 [server_config](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/resources/cz/inovatika/arup/digiarchiv/web/server_config.json)  
-`{  
-  "solrhost": "http://localhost:8983/solr/",   
-  "solrRels" : "http://localhost:8983/solr/",  
+   `{  
+    "solrhost": "http://localhost:8983/solr/",   
+    "solrRels" : "http://localhost:8983/solr/",  
     
   "OAI": {  
     "url": "https://api.aiscr.cz/dapro/oai",  
