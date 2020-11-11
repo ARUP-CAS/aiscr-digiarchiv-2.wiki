@@ -8,6 +8,7 @@ Tomcat 9
 
 ## Konfigurace
 ### Server
+[server_config](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/resources/cz/inovatika/arup/digiarchiv/web/server_config.json)  
 `{  
   "solrhost": "http://localhost:8983/solr/",   
   "solrRels" : "http://localhost:8983/solr/",  
@@ -17,59 +18,27 @@ Tomcat 9
     "sets": ["soubor", "adb", "dok_jednotka", "ext_zdroj", "pian", "let", "projekt", "akce", "lokalita", "samostatny_nalez", "dokument"]   
   },  
   
-  "imagesDir": "/home/alberto/Projects/ARUP/data/",  
-  "thumbsDir": "/home/alberto/.amcr/thumbs/",  
-  "thesauriDir": "/home/alberto/.amcr/thesauri/",  
-  "dynamicThumbs": false,
-  "thumbWidth": 100,
-  "thumbHeight": 100,
-  "mediumHeight": 1000,
-  "maxPixels": 5000000,
-  "watermark.alpha": 0.5,
-  "sessionTimeout": 300,
-  "indexSecLevel": "E",
-  "translations": {
-    "jazyk_dokumentu": {
-      "heslar": "jazyk_dokumentu",
-      "label": "caption"
-    },
-    "typ_dokumentu": {
-      "heslar": "typ_dokumentu",
-      "label": "caption"
-    },
-    "kategorie_dokumentu": {
-      "heslar": "typ_dokumentu",
-      "label": "caption"
-    },
-    
-    "organizace_autora": {
-      "heslar": "organizace",
-      "label": "caption"
-    },
-    "pristupnost_dokument": {
-      "heslar": "pristupnost_dokument",
-      "label": "vyznam"
-    },
-    "rada": {
-      "heslar": "rada",
-      "label": "vysvetlivka"
-    },
-    "ulozeni_originalu": {
-      "heslar": "ulozeni_originalu",
-      "label": "caption"
-    },
-    "material_dokumentu": {
-      "heslar": "material_dokumentu",
-      "label": "caption"
-    },
-    "katastr": {
-      "heslar": "katastr",
-      "label": "caption"
-    },
-    "okres": {
-      "heslar": "okresy",
-      "label": "full_name"
-    }
+  "imagesDir": "/home/alberto/Projects/ARUP/data/",   
+  "thumbsDir": "/home/alberto/.amcr/thumbs/",    
+  "thesauriDir": "/home/alberto/.amcr/thesauri/",    
+  "dynamicThumbs": false,  
+  "thumbWidth": 100,  
+  "thumbHeight": 100,  
+  "mediumHeight": 1000,  
+  "maxPixels": 5000000,  
+  "watermark.alpha": 0.5,  
+  "sessionTimeout": 300,  
+  "indexSecLevel": "E",  
+  "translations": {  
+    "jazyk_dokumentu": {  
+      "heslar": "jazyk_dokumentu",  
+      "label": "caption"  
+    },  
+    "typ_dokumentu": {  
+      "heslar": "typ_dokumentu",  
+      "label": "caption"  
+    },  
+    ...
   },
 
   "amcrapi": {
