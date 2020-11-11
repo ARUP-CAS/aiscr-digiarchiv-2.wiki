@@ -5,6 +5,7 @@ Java > 8
 SOLR 8.1
 Tomcat 9
 
+## Indexace  
 
 ## Konfigurace
 ### Server
