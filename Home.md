@@ -24,27 +24,29 @@ Indexace urcite entity
 ## Konfigurace
 ### Server
 [server_config](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/resources/cz/inovatika/arup/digiarchiv/web/server_config.json)  
-     `{  
 
-      "solrhost": "http://localhost:8983/solr/",   
-      "solrRels" : "http://localhost:8983/solr/",  
+Nekolik konfiguracnich klicu:
+      `
+
+      "solrhost": "http://localhost:8983/solr/",   // URL adresa SOLRu   
+      "solrRels" : "http://localhost:8983/solr/", // URL adresa SOLRu pro core soubor. Dava moznost rozdelit na dva servery   
     
-      "OAI": {  
-         "url": "https://api.aiscr.cz/dapro/oai",  
-         "sets": ["soubor", "adb", "dok_jednotka", "ext_zdroj", "pian", "let", "projekt", "akce", "lokalita", "samostatny_nalez", "dokument"]   
+      "OAI": {  // Tady jsou grupovane vlastno pro indexace   
+         "url": "https://api.aiscr.cz/dapro/oai",  // URL adresa OAI service v AMCR API serveru   
+         "sets": ...   
        },  
   
-       "imagesDir": "/home/alberto/Projects/ARUP/data/",   
-       "thumbsDir": "/home/alberto/.amcr/thumbs/",    
-       "thesauriDir": "/home/alberto/.amcr/thesauri/",    
-> >   "dynamicThumbs": false,  
-> >   "thumbWidth": 100,  
-> >   "thumbHeight": 100,  
-> >   "mediumHeight": 1000,  
-> >   "maxPixels": 5000000,  
-> >   "watermark.alpha": 0.5,  
-> >   "sessionTimeout": 300,  
-> >   "indexSecLevel": "E",  
+       "imagesDir": "/home/alberto/Projects/ARUP/data/",   // Slozka obsahujuci originalni soubory   
+       "thumbsDir": "/home/alberto/.amcr/thumbs/",  // Slozka obsahujuci generovane nahledy    
+       "thesauriDir": "/home/alberto/.amcr/thesauri/",  // Slozka obsahujici csv soubory pro preklady      
+       "dynamicThumbs": false,  // Maji li se generovat nahledy dynamicky, v pripade ze nexistuje. Muze zpusobit zpomaleny serveru pro moc velke soury   
+       "thumbWidth": 100, // Sirka nahledu v seznamu vysledku   
+       "thumbHeight": 100, // Vyska nahledu v seznamu vysledku   
+       "mediumHeight": 1000,  // Vyska nahledu v dialogu prochazeni souboru   
+       "watermark.alpha": 0.5, // Uroven pruhlednosti generovaneho watermark  
+       "sessionTimeout": 300, // Timeout ve vterinach pro odhalseni uzivatele  
+       "indexSecLevel": "E",  // Minimalni pristupnost prihlaseneho uzivatele pro indexaci  
+
   "translations": {  
     "jazyk_dokumentu": {  
       "heslar": "jazyk_dokumentu",  
