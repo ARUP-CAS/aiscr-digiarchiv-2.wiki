@@ -1,9 +1,10 @@
 # DigiArchiv web
 
 ## Instalace
-Java > 8
-SOLR 8.1
-Tomcat 9
+Java > 8  
+SOLR 8.1  
+Tomcat 9  
+Nodejs  
 
 ## Indexace  
 Pro indexace prekaldu aplikace pouziva generovane csv soubory dostupne na serveru  
@@ -23,26 +24,27 @@ Indexace urcite entity
 ## Konfigurace
 ### Server
 [server_config](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/resources/cz/inovatika/arup/digiarchiv/web/server_config.json)  
-   `{  
-    "solrhost": "http://localhost:8983/solr/",   
-    "solrRels" : "http://localhost:8983/solr/",  
+     `{  
+
+      "solrhost": "http://localhost:8983/solr/",   
+      "solrRels" : "http://localhost:8983/solr/",  
     
-  "OAI": {  
-    "url": "https://api.aiscr.cz/dapro/oai",  
-    "sets": ["soubor", "adb", "dok_jednotka", "ext_zdroj", "pian", "let", "projekt", "akce", "lokalita", "samostatny_nalez", "dokument"]   
-  },  
+      "OAI": {  
+         "url": "https://api.aiscr.cz/dapro/oai",  
+         "sets": ["soubor", "adb", "dok_jednotka", "ext_zdroj", "pian", "let", "projekt", "akce", "lokalita", "samostatny_nalez", "dokument"]   
+       },  
   
-  "imagesDir": "/home/alberto/Projects/ARUP/data/",   
-  "thumbsDir": "/home/alberto/.amcr/thumbs/",    
-  "thesauriDir": "/home/alberto/.amcr/thesauri/",    
-  "dynamicThumbs": false,  
-  "thumbWidth": 100,  
-  "thumbHeight": 100,  
-  "mediumHeight": 1000,  
-  "maxPixels": 5000000,  
-  "watermark.alpha": 0.5,  
-  "sessionTimeout": 300,  
-  "indexSecLevel": "E",  
+       "imagesDir": "/home/alberto/Projects/ARUP/data/",   
+       "thumbsDir": "/home/alberto/.amcr/thumbs/",    
+       "thesauriDir": "/home/alberto/.amcr/thesauri/",    
+> >   "dynamicThumbs": false,  
+> >   "thumbWidth": 100,  
+> >   "thumbHeight": 100,  
+> >   "mediumHeight": 1000,  
+> >   "maxPixels": 5000000,  
+> >   "watermark.alpha": 0.5,  
+> >   "sessionTimeout": 300,  
+> >   "indexSecLevel": "E",  
   "translations": {  
     "jazyk_dokumentu": {  
       "heslar": "jazyk_dokumentu",  
