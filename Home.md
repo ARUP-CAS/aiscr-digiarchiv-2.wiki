@@ -18,7 +18,8 @@ SOLR bezi v standalone mode. Aplikace pouziva 5 cores:
  Aplikace bezi v JAVA kontaineru tomcat. Vyhozi konfigurace maven (pom.xml soubotu) projektu vytvori aplikace v kontextu /amcr, a port 8080. To znamena ze app bude dostupna jako http://localhost:8080/amcr. Toto lze zmenit pomoci "context.name" property v pom.xml
 
 ### Nodejs
-Minimalne pozadovana verze je 12  
+https://nodejs.org/en/download/  
+Minimalne pozadovana verze je 12.   
 Nodejs je nutno instalovat pro vytvareni jiz renderovane stranek perzistetnich odkazu na serveru.  
 Proces pro generovani renderovanych stranek se spusti, z adresarem webapp ('tomcathome/webapps/amcr') prikazem:
   node server/main.js http://localhost:8080/amcr/  
