@@ -1,4 +1,4 @@
-# DigiArchiv web
+# Digitální Archiv 2.x
 
 ## Instalace
 Aplikace potrebuje nasledujici komponenty:
