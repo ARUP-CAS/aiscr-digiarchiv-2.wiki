@@ -3,18 +3,19 @@
 ## Instalace
 Aplikace potrebuje nasledujici komponenty:
 ### JavaSDK 11. 
-Pro beh tomcatu a SOLRu 
+Pro beh tomcatu a SOLRu  
 ###SOLR 8.5 . 
 Minimalne pozadovana verze SOLRu je 8.0. Je mozne aktualizovat SOLR v ramci jedne hlavni verze. Pri prechodu na dalsi je potreba reindexovat, pripadne zkontrolovat konfiguraci poli.    
 SOLR bezi v standalone mode. Aplikace pouziva 5 cores:  
   - entities: hlavni index aplikace. Zde jsou indexovane vsechny entities, ktere lze dohledat v rozhrani.
-  - soubor:  
-  - heslar:  
-  - translations:  
-  - favorites:  
+  - soubor:  obsahuje informaci o souborech   
+  - heslar: pomocni index s informaci heslaru z AMCR API 
+  - translations: index prekladu dat z csv souboru  
+  - favorites: drzi informaci o oblinenich polozkach uzivatelu   
 
 
-Tomcat 9  Aplikace bezi v JAVA kontaineru tomcat. Vyhozi konfigurace maven (pom.xml soubotu) projektu vytvori aplikace v kontextu /amcr, a port 8080. To znamena ze app bude dostupna jako http://localhost:8080/amcr. Toto lze zmenit pomoci "context.name" property v pom.xml
+###Tomcat 9  
+ Aplikace bezi v JAVA kontaineru tomcat. Vyhozi konfigurace maven (pom.xml soubotu) projektu vytvori aplikace v kontextu /amcr, a port 8080. To znamena ze app bude dostupna jako http://localhost:8080/amcr. Toto lze zmenit pomoci "context.name" property v pom.xml
 
 Nodejs  > 12
 Nodejs je nutno instalovat pro vytvareni jiz renderovane stranek perzistetnich odkazu na serveru.  
@@ -23,7 +24,7 @@ Proces pro generovani renderovanych stranek se spusti, z adresarem webapp ('tomc
 kde posledni parametr obsahuje lokalni url aplikace pod tomcatem
 
 ## Indexace  
-Pro indexace prekaldu aplikace pouziva generovane csv soubory dostupne na serveru  
+Pro indexace prekladu aplikace pouziva generovane csv soubory dostupne na serveru  
 /api/index/translations  
 
 Pro indexace entit aplikace pouziva OAI API AMCR.
