@@ -6,6 +6,8 @@ Aplikace potrebuje nasledujici komponenty:
 Pro beh tomcatu a SOLRu  
 ### SOLR 8.5 . 
 Minimalne pozadovana verze SOLRu je 8.0. Je mozne aktualizovat SOLR v ramci jedne hlavni verze. Pri prechodu na dalsi je potreba reindexovat, pripadne zkontrolovat konfiguraci poli.    
+
+[Konfigurovane cores](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/tree/main/solr), kopirovat do solr_home adresare. Adresar se nachazi, pri vychozi instalace SOLRu v /solr_home/server/solr
 SOLR bezi v standalone mode. Aplikace pouziva 5 cores:  
   - entities: hlavni index aplikace. Zde jsou indexovane vsechny entities, ktere lze dohledat v rozhrani.
   - soubor:  obsahuje informaci o souborech   
