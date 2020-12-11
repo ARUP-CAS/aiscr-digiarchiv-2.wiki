@@ -47,15 +47,14 @@ Indexace urcite entity
 [server_config](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/resources/cz/inovatika/arup/digiarchiv/web/server_config.json)  
 
 Nekolik konfiguracnich klicu:
-      `
-
-      "solrhost": "http://localhost:8983/solr/",   // URL adresa SOLRu   
-      "solrRels" : "http://localhost:8983/solr/", // URL adresa SOLRu pro core soubor. Dava moznost rozdelit na dva servery   
-    
-      "OAI": {  // Tady jsou grupovane vlastno pro indexace   
-         "url": "https://api.aiscr.cz/dapro/oai",  // URL adresa OAI service v AMCR API serveru   
-         "sets": ...   
-       },  
+      
+`"solrhost": "http://localhost:8983/solr/"`   URL adresa SOLRu   
+`"solrRels" : "http://localhost:8983/solr/"` URL adresa SOLRu pro core soubor. Dava moznost rozdelit na dva servery   
+`"OAI": {  `
+         `"url": "https://api.aiscr.cz/dapro/oai" `  URL adresa OAI service v AMCR API serveru  
+         `"sets": ...   `
+`},`  
+Tady jsou grupovane vlastno pro indexace   
   
        "imagesDir": "/home/alberto/Projects/ARUP/data/",   // Slozka obsahujuci originalni soubory   
        "thumbsDir": "/home/alberto/.amcr/thumbs/",  // Slozka obsahujuci generovane nahledy    
@@ -237,7 +236,7 @@ Nekolik konfiguracnich klicu:
   
   "pasSecuredFields": ["lokalizace", "katastr"]
 }
-`
+
 
 ### Client
 `{
