@@ -15,8 +15,15 @@ Vychozi zoom a polohy mapy. Odpovida celou CR
 Sekce `"heatmapOptions"` kontroluje podobu heatmap, gradienty, pruhlednost, prumer...  
   
 V sekci `"sorts"` definujeme moznosti razeni vysledku podle entity.  
-
   
 `"selRows": [10, 20, 50]` Seznam poctu vysledku na strance  
 `"defaultRows": 50` Vychozi pocet vysledku na strance  
+  
+  
+`"exportRowsLimit": 1000`, Maximalni pocet zaznamu pri exportu  
+  
+V sekci `"filterFields"` definujeme seznam volnych filtru a jeho typ. "field" je nazev pole v indexu. Typ muze byt "text", "number", "date" a "boolean"    
+
+    
+
 
