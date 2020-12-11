@@ -11,5 +11,12 @@ Vychozi zoom a polohy mapy. Odpovida celou CR
 `"maxZoom": 19` Maximalni zoom. 19 pro OpenStreetMap  
 `"hitZoomLevel": 16` Zoom pri otevreni mapy na konkretni zaznam  
 
-
+  
 Sekce `"heatmapOptions"` kontroluje podobu heatmap, gradienty, pruhlednost, prumer...  
+  
+V sekci `"sorts"` definujeme moznosti razeni vysledku podle entity.  
+
+  
+`"selRows": [10, 20, 50]` Seznam poctu vysledku na strance  
+`"defaultRows": 50` Vychozi pocet vysledku na strance  
+
