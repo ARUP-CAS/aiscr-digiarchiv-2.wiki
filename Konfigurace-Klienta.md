@@ -23,7 +23,14 @@ V sekci `"sorts"` definujeme moznosti razeni vysledku podle entity.
 `"exportRowsLimit": 1000`, Maximalni pocet zaznamu pri exportu  
   
 V sekci `"filterFields"` definujeme seznam volnych filtru a jeho typ. "field" je nazev pole v indexu. Typ muze byt "text", "number", "date" a "boolean"    
-
+  
+Klic `"facets"` urcuje poradi facetu. Vychozi nastaveni je:  
+ ["pristupnost", "f_areal", "f_obdobi", "f_aktivita","f_kategorie", "f_druh_nalezu", "f_specifikace", "f_typ_nalezu","f_okres", "f_katastr", "f_typ_vyzkumu", "f_dok_jednotka_typ",  "f_adb_typ_sondy","f_adb_podnet", "f_pian_typ", "f_pian_presnost", "f_pian_zm10"]  
+  
+`"dateFacets"` Facety pro datum a jejich poradi v UI:  
+ ["datum_zverejneni", "datum_provedeni", "extra_data_datum_vzniku", "let_datum", "datum_nalezu"]  
+  
+`"numberFacets"`  Facety pro cislelna pole:  
+ ["hloubka"]  
+  
     
-
-
