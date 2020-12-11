@@ -31,6 +31,9 @@ Klic `"facets"` urcuje poradi facetu. Vychozi nastaveni je:
  ["datum_zverejneni", "datum_provedeni", "extra_data_datum_vzniku", "let_datum", "datum_nalezu"]  
   
 `"numberFacets"`  Facety pro cislelna pole:  
- ["hloubka"]  
-  
-    
+ ["hloubka"]   
+   
+V sekci `"uiVars"` jsou ruzne vlastnosti UI
+`"panelHeightInCard": "36px"` Vyska hlavicku kart, napr. u souvizejicich zaznamu.  
+
+      
