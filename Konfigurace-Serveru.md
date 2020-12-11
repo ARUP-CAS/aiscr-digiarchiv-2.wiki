@@ -25,7 +25,7 @@ Tady jsou grupovane vlastnosti pro indexace
 `"imagesDir": "/cesta_k_datum/"` Slozka obsahujuci originalni soubory   
 `"thumbsDir": "/cesta_k_nahledum/"`   Slozka obsahujuci generovane nahledy    
 
-`"thesauriDir": "/home/alberto/.amcr/thesauri/"`  Slozka obsahujici csv soubory pro preklady      
+`"thesauriDir": "/var/lib/digiarchiv/thesauri/"`  Slozka obsahujici csv soubory pro preklady      
 `"dynamicThumbs": false`  Maji li se generovat nahledy dynamicky, v pripade ze nexistuje. Muze zpusobit zpomaleny serveru pro moc velke soury   
 `"thumbWidth": 100` Sirka nahledu v seznamu vysledku   
 `"thumbHeight": 100` Vyska nahledu v seznamu vysledku   
