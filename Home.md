@@ -41,7 +41,7 @@ Indexace entit
 Indexace urcite entity  
 /api/index/nazev_entity (napriklad /api/index/dokument)  
 
-Pro plné nahrazení indexu je třeba připojit příkaz
+Pro plné nahrazení indexu je třeba připojit příkaz  
 ?clean=true
 
 ## Konfigurace
