@@ -45,6 +45,8 @@ Pro plné nahrazení indexu je třeba připojit příkaz
 ?clean=true
 
 ## Konfigurace
+Pro uplatnění nové konfigurace je nutno zavolat: /config?reset=true
+
 ### Server
 
 ### Client
