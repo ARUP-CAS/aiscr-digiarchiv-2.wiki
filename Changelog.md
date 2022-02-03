@@ -1,0 +1,80 @@
+# Changelog
+Tato stránka popisuje změny provedené v aplikaci v rámci jednotlivých nasazených verzí.
+
+## v2.1.0
+### Úprava mapového prostředí
+* Došlo k zásadní optimalizaci rychlosti načítání a odezvy mapy.
+* Mapa se nově zobrazuje ve třech úrovních podle počtu záznamů - heatmapa, clustering a plné zobrazení.
+* Při zobrazení heatmapy a clusteringu nejsou na mapě přímo zvýrazněné jednotlivé záznamy z menu z výsledky (lze na ně přejít kliknutím na daný záznam).
+* Při plném zobrazení jsou zobrazeny nejen bodové prvky a středy linií/ploch, ale též tvary geometrií, které reprezentují.
+* Nově je možno volit podkladové vrstvy mapy (Základní mapy, Ortofoto, DMR 5G), vč. překryvů katastrální a parcelní mapou.
+* Došlo k reorganizaci umístění ovládacích prvků (nově organizovány v záhlaví mapy).
+* Bylo optimalizováno responsivní chování tak, aby mapu bylo možné efektivně používat i na mobilních zařízeních.
+* V souvislosti s úpravou responsivity je ve výchozím režimu skryto menu Filtrace/Výsledky. Menu nově překrývá mapu, proto při procházení mohou být v menu zobrazeny i výsledky viditelné až po skrytí menu či posunu mapy.
+* Obsah mapy jde nově exportovat ve formátech GeoJSON, WKT a GML, a to pomocí příslušeného tlačítka "Exportovat seznam" u mapy.
+* V tooltipu PIAN se zobrazuje počet navázaných záznamů.
+* Pokud je na z mapy zvolený prvek připojen jediný záznam, automaticky se otevře jeho detail.
+* Byla výrazně zvýšeno maximální měřítko pro přiblížení mapy.
+
+### Úpravy zobrazení záznamů
+* U každého záznamu je nově možné poslat zpětnou vazbu. Je tak možné upozorňovat správce na chyby či potřebu doplnění konkrétních záznamů.
+* Tlačítko “Odkaz” u každého záznamu bylo doplněno o možnost prokliku do API AIS CR. Upozorňujeme, že plné zobrazení všech záznamů obsahuje pouze nativní formát AMČR (oai_amcr).
+* Každý záznam je nově opatřen v pravém horním rohu informací o datu poslední změny. Výchozí řazení je nastaveno nově podle tohoto atributu sestupně.
+* U samostatného nálezu se nyní zobrazuje též kategorie nálezu a souřadnice (pokud jsou danému uživateli přístupné).
+* Při přechodu na persistentní odkaz a při tisku přes odpovídající tlačítka je nyní zachován zvolený jazyk rozhraní a nedochází k přepnutí na výchozí jazyk.
+* Na cílové stránce persistentního odkazu se nyní zobrazují nadřazené záznamy u všech typů entit (tj. včetně komponent, ADB apod.).
+* Bylo optimalizováno řádkové zobrazení záznamů.
+
+### Úpravy vyhledávání
+* Ve facetové filtraci je nyní možno jednotlivá hesla řadit podle četnosti, abecedně nebo podle pořadí v hesláři.
+* Byl sjednocen princip vyhledávání přes pole "Zadejte vyhledávací dotaz" a "Filtrovat podle pole bez hesláře". Za oddělovače slov jsou nyní považovány pouze mezery, lze proto např. identifikátory záznamů vyhledávat i bez užití uvozovek.
+* Byla zrušena nestandardní faceta "Kategorie dokumentu" a nahrazena běžnými facetami "Dokument - kategorie" a "Dokument - typ"
+
+### Dílčí úpravy uživatelského prostředí
+* Organizace jsou nyní na všech relevantních místech zobrazovány plnými oficiálními názvy.
+* V zápatí nově referujeme na záznam o Digitálním archivu v indexu re3data provozovaným v rámci DataCite.
+* Každá volba typu záznamu (Dokumenty, Projekty, Akce…)  je nyní na úvodní stránce i na stránce s výsledky opatřena vysvětlujícím textem v tooltipu (zobrazí se po najetí myši).
+* Došlo k ladění grafického rozhraní (sjednocení výšek záhlaví, zmenšení zbytných mezer apod.).
+
+### Úpravy backend
+* Externí zdroj byl pro účely indexace rozdělen na jednotlivá pole.
+* Byly důsledně odděleny klíče pro tvorbu překladů interface.
+* Byl změněn algoritmus indexace pro fulltextové vyhledávání ze StandardTokenizerFactory na WhitespaceTokenizerFactory.
+
+### Opravy chyb
+* Byly opraveny oddělovače ve výpisu zahrnutých externích posudků u dokumentů.
+* Byla odstraněna chyba, kdy mohlo docházet k neočekávanému chování při vyhledávání podle přesného datumu.
+* Bylo opraveno generování náhledů pro obrázky s průhledným pozadím.
+* Byly odstraněny dílčí problémy v konfiguračních souborech.
+
+## v2.0.7
+* Byl opraven response header pro stahované soubory.
+
+## v2.0.6
+* U samostatných nálezů byla doplněna faceta pro filtraci podle orhanizace.
+* Byla vyřešena chyba, kdy se nezobrazovala třetí fotografie u samostatných nálezů.
+
+## v2.0.5
+* Byl vyřešen problém s chybným ořezem náhledů dokumentů.
+* V mobilním zobrazení byla doplněna chybějící položka "Registrovat uživatele".
+* Byl odstraněna chyba, kdy se u samostatných nálezů indexovala pouze první fotografie.
+* Byl vyřešen problém s grafickým chováním facet při zobrazení dlouhých názvů a rolování.
+* Byly odstraněny dílčí nedostatky v responsivním chování.
+* Byl vyřešen problém, kdy docházelo k zacyklení přihlašovací obrazovky při zadání nesprávných údajů.
+* Byla změněna ikona pro filtraci.
+* Došlo ke grafickému sjednocení nadpisů.
+* Byla vyřešena chyba v indexaci projektů.
+
+## v2.0.4
+* Byla odstraněna chyba, kdy nebylo zobrazeno tlačítko "Zobrazit v mapě" u samostatných nálezů.
+* Byla odstraněna chyba způsobující problém s přihlášením na stránce persistentního odkazu.
+* Byly odstraněny problémy se zobrazováním náhledů u samostatných nálezů.
+
+## v2.0.3
+* Byla odstraněna chyba, která způsobovala opakované zobrazení neidentifikovaných akcí.
+
+## v2.0.2
+* Byla odstraněna chyba v přístupnosti samostatných nálezů.
+
+## v2.0.1
+* Byla odstraněna chyba v syntaxi výstupů ve formátu BibTeX.
