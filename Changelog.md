@@ -1,6 +1,6 @@
 Tato stránka popisuje změny provedené v aplikaci v rámci jednotlivých nasazených verzí.
 
-### v2.1.0
+# v2.1.0
 **Úprava mapového prostředí**
 * Došlo k zásadní optimalizaci rychlosti načítání a odezvy mapy.
 * Mapa se nově zobrazuje ve třech úrovních podle počtu záznamů - heatmapa, clustering a plné zobrazení.
@@ -46,14 +46,14 @@ Tato stránka popisuje změny provedené v aplikaci v rámci jednotlivých nasaz
 * Bylo opraveno generování náhledů pro obrázky s průhledným pozadím.
 * Byly odstraněny dílčí problémy v konfiguračních souborech.
 
-### v2.0.7
+# v2.0.7
 * Byl opraven response header pro stahované soubory.
 
-### v2.0.6
+# v2.0.6
 * U samostatných nálezů byla doplněna faceta pro filtraci podle orhanizace.
 * Byla vyřešena chyba, kdy se nezobrazovala třetí fotografie u samostatných nálezů.
 
-### v2.0.5
+# v2.0.5
 * Byl vyřešen problém s chybným ořezem náhledů dokumentů.
 * V mobilním zobrazení byla doplněna chybějící položka "Registrovat uživatele".
 * Byl odstraněna chyba, kdy se u samostatných nálezů indexovala pouze první fotografie.
@@ -64,16 +64,16 @@ Tato stránka popisuje změny provedené v aplikaci v rámci jednotlivých nasaz
 * Došlo ke grafickému sjednocení nadpisů.
 * Byla vyřešena chyba v indexaci projektů.
 
-### v2.0.4
+# v2.0.4
 * Byla odstraněna chyba, kdy nebylo zobrazeno tlačítko "Zobrazit v mapě" u samostatných nálezů.
 * Byla odstraněna chyba způsobující problém s přihlášením na stránce persistentního odkazu.
 * Byly odstraněny problémy se zobrazováním náhledů u samostatných nálezů.
 
-### v2.0.3
+# v2.0.3
 * Byla odstraněna chyba, která způsobovala opakované zobrazení neidentifikovaných akcí.
 
-### v2.0.2
+# v2.0.2
 * Byla odstraněna chyba v přístupnosti samostatných nálezů.
 
-### v2.0.1
+# v2.0.1
 * Byla odstraněna chyba v syntaxi výstupů ve formátu BibTeX.
