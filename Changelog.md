@@ -2,7 +2,7 @@
 Tato stránka popisuje změny provedené v aplikaci v rámci jednotlivých nasazených verzí.
 
 ## v2.1.0
-### Úprava mapového prostředí
+**Úprava mapového prostředí**
 * Došlo k zásadní optimalizaci rychlosti načítání a odezvy mapy.
 * Mapa se nově zobrazuje ve třech úrovních podle počtu záznamů - heatmapa, clustering a plné zobrazení.
 * Při zobrazení heatmapy a clusteringu nejsou na mapě přímo zvýrazněné jednotlivé záznamy z menu z výsledky (lze na ně přejít kliknutím na daný záznam).
@@ -16,7 +16,7 @@ Tato stránka popisuje změny provedené v aplikaci v rámci jednotlivých nasaz
 * Pokud je na z mapy zvolený prvek připojen jediný záznam, automaticky se otevře jeho detail.
 * Byla výrazně zvýšeno maximální měřítko pro přiblížení mapy.
 
-### Úpravy zobrazení záznamů
+**Úpravy zobrazení záznamů**
 * U každého záznamu je nově možné poslat zpětnou vazbu. Je tak možné upozorňovat správce na chyby či potřebu doplnění konkrétních záznamů.
 * Tlačítko “Odkaz” u každého záznamu bylo doplněno o možnost prokliku do API AIS CR. Upozorňujeme, že plné zobrazení všech záznamů obsahuje pouze nativní formát AMČR (oai_amcr).
 * Každý záznam je nově opatřen v pravém horním rohu informací o datu poslední změny. Výchozí řazení je nastaveno nově podle tohoto atributu sestupně.
@@ -25,23 +25,23 @@ Tato stránka popisuje změny provedené v aplikaci v rámci jednotlivých nasaz
 * Na cílové stránce persistentního odkazu se nyní zobrazují nadřazené záznamy u všech typů entit (tj. včetně komponent, ADB apod.).
 * Bylo optimalizováno řádkové zobrazení záznamů.
 
-### Úpravy vyhledávání
+**Úpravy vyhledávání**
 * Ve facetové filtraci je nyní možno jednotlivá hesla řadit podle četnosti, abecedně nebo podle pořadí v hesláři.
 * Byl sjednocen princip vyhledávání přes pole "Zadejte vyhledávací dotaz" a "Filtrovat podle pole bez hesláře". Za oddělovače slov jsou nyní považovány pouze mezery, lze proto např. identifikátory záznamů vyhledávat i bez užití uvozovek.
 * Byla zrušena nestandardní faceta "Kategorie dokumentu" a nahrazena běžnými facetami "Dokument - kategorie" a "Dokument - typ"
 
-### Dílčí úpravy uživatelského prostředí
+**Dílčí úpravy uživatelského prostředí**
 * Organizace jsou nyní na všech relevantních místech zobrazovány plnými oficiálními názvy.
 * V zápatí nově referujeme na záznam o Digitálním archivu v indexu re3data provozovaným v rámci DataCite.
 * Každá volba typu záznamu (Dokumenty, Projekty, Akce…)  je nyní na úvodní stránce i na stránce s výsledky opatřena vysvětlujícím textem v tooltipu (zobrazí se po najetí myši).
 * Došlo k ladění grafického rozhraní (sjednocení výšek záhlaví, zmenšení zbytných mezer apod.).
 
-### Úpravy backend
+**Úpravy backend**
 * Externí zdroj byl pro účely indexace rozdělen na jednotlivá pole.
 * Byly důsledně odděleny klíče pro tvorbu překladů interface.
 * Byl změněn algoritmus indexace pro fulltextové vyhledávání ze StandardTokenizerFactory na WhitespaceTokenizerFactory.
 
-### Opravy chyb
+**Opravy chyb**
 * Byly opraveny oddělovače ve výpisu zahrnutých externích posudků u dokumentů.
 * Byla odstraněna chyba, kdy mohlo docházet k neočekávanému chování při vyhledávání podle přesného datumu.
 * Bylo opraveno generování náhledů pro obrázky s průhledným pozadím.
