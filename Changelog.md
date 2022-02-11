@@ -4,7 +4,7 @@ Tato stránka popisuje změny provedené v aplikaci v rámci jednotlivých nasaz
 **Úprava mapového prostředí**
 * Došlo k zásadní optimalizaci rychlosti načítání a odezvy mapy.
 * Mapa se nově zobrazuje ve třech úrovních podle počtu záznamů - heatmapa, clustering a plné zobrazení.
-* Při zobrazení heatmapy a clusteringu nejsou na mapě přímo zvýrazněné jednotlivé záznamy z menu s výsledky (lze na ně přejít kliknutím na daný záznam) a listování nijak neovlivňuje zobrazení.
+* Při zobrazení heatmapy a clusteringu nejsou na mapě přímo zvýrazněné jednotlivé záznamy z menu s výsledky (lze na ně přejít kliknutím na daný záznam) a listování nijak neovlivňuje zobrazení dat.
 * Při plném zobrazení jsou zobrazeny nejen bodové prvky a středy linií/ploch, ale též tvary geometrií, které reprezentují.
 * Nově je možno volit podkladové vrstvy mapy (Základní mapy, Ortofoto, DMR 5G), vč. překryvů katastrální a parcelní mapou.
 * Došlo k reorganizaci umístění ovládacích prvků (nově organizovány v záhlaví mapy).
