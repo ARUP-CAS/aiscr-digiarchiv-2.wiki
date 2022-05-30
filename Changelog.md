@@ -1,5 +1,13 @@
 Tato stránka popisuje změny provedené v aplikaci v rámci jednotlivých nasazených verzí.
 
+# v2.1.1
+* Opraveny chyby v překladech hesláře posudků.
+* Opravena doporučená citace při stahování foto samostatného nálezu.
+* Opraveny oddělovače jmen v doporučené citaci.
+* Opravena indexace dokumentačních jednotek a komponent na základě viditelnosti nadřazeného záznamu.
+* Odstraněn problém v poli "Vyhledejte pojem v heslářových filtrech", kdy nedocházelo k resetu výběru při smazání vloženého textu.
+* U dokumentů bez náhledu nově zobrazována ikona, aby byl umožněn proklik na stažení souboru, který nemá náhledy.
+
 # v2.1.0
 **Úprava mapového prostředí**
 * Došlo k zásadní optimalizaci rychlosti načítání a odezvy mapy.
