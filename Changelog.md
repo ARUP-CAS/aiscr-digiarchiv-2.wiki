@@ -1,5 +1,17 @@
 Tato stránka popisuje změny provedené v aplikaci v rámci jednotlivých nasazených verzí.
 
+# v2.1.2
+* Zajištěno bezproblémové načítání položek s velkým množstvím souvisejících záznamů.
+* U záznamů se nově vypisují pouze unikátní názvy katastrálních území a duplicity jsou skryté.
+* Vyřešen problém s chybějícími náhledy u některých dokumentů.
+* Opraveny některé chyby zobrazení persistentních stránek záznamů.
+* Doplněny anglické překlady pro názvy vrstev mapy.
+* Opravena chyba způsobující problémy s vyhledáváním podle některých ID.
+* Opraveno chybné zobrazení nepotvrzených PIAN.
+* Aktualizace systémových součástí (přechod na Angular v14).
+* Oprava překladů při užití některých in-line filtrů.
+* Skryta faceta kulturní památka z důvodu nerelevantních hodnot pro uživatele.
+
 # v2.1.1
 * Opraveny chyby v překladech hesláře posudků.
 * Opravena doporučená citace při stahování foto samostatného nálezu.
