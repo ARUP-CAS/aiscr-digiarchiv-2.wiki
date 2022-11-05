@@ -53,3 +53,6 @@ Pro uplatnění nové konfigurace je nutno zavolat: /config?reset=true
 
 
 ## Hledani
+
+## Zápis aktuální verze aplikace
+https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
