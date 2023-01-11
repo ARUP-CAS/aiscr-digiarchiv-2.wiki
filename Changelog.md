@@ -3,8 +3,8 @@ Tato stránka popisuje změny provedené v aplikaci v rámci jednotlivých nasaz
 Aktuální verze aplikace se upravuje v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
 # v2.1.3
-* opravy zabezpečení při zobrazování katastrů
-* oprava zobrazení poznámky a hloubky u samostatných nálezů
+* Opraveno zabezpečení při zobrazování katastrů.
+* Opraveno zobrazení poznámky a hloubky u samostatných nálezů.
 
 # v2.1.2
 * Zajištěno bezproblémové načítání položek s velkým množstvím souvisejících záznamů.
