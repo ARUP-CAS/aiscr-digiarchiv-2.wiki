@@ -1,6 +1,8 @@
 Tato stránka popisuje změny provedené v aplikaci v rámci jednotlivých nasazených verzí.
 
-Aktuální verze aplikace se upravuje v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
+Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/releases
+
+Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
 # v2.1.3
 * Opraveno zabezpečení při zobrazování katastrů.
