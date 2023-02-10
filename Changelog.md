@@ -4,6 +4,12 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v2.1.4
+* Opraveno nekonečné načítání stránky, pokud je související záznam nepřístupný.
+* Opraveno zobrazení souvisejících záznamů při zobrazení záznamu z mapového prostředí.
+* Opravena chyba zobrazení při nevyplněném roku vzniku dokumentu.
+* Optimalizace nastavení pro generování náhledů.
+
 # v2.1.3
 * Opraveno zabezpečení při zobrazování katastrů.
 * Opraveno zobrazení poznámky a hloubky u samostatných nálezů.
