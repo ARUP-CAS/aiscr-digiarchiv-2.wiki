@@ -4,6 +4,13 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v2.1.5
+* Opraveno chybné zobrazení souvisejících záznamů pro ADB a PIAN.
+* Opraveno chybné zobrazení roku dokumentu u souvisejících záznamů.
+* Opravena chyba zalamování v prohlížečích Chrome a Edge.
+* Optimalizace pozicování tooltipů pro facety.
+* Provedena aktualizace vybraných knihoven.
+
 # v2.1.4
 * Opraveno nekonečné načítání stránky, pokud je související záznam nepřístupný.
 * Opraveno zobrazení souvisejících záznamů při zobrazení záznamu z mapového prostředí.
