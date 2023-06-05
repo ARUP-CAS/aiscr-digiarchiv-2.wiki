@@ -8,6 +8,7 @@ Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/ais
 * Opraveno chybné zobrazení souvisejících záznamů pro ADB a PIAN.
 * Opraveno chybné zobrazení roku dokumentu u souvisejících záznamů.
 * Opravena chyba zalamování v prohlížečích Chrome a Edge.
+* Optimalizace zabezpečení citlivých dat.
 * Optimalizace pozicování tooltipů pro facety.
 * Provedena aktualizace vybraných knihoven.
 
