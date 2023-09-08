@@ -4,6 +4,12 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v2.1.5b
+* Zajištění archivace v Zenodo a doplnění DOI.
+
+# v2.1.5a
+* Doplněna preferovaná citace zdrojového kódu.
+
 # v2.1.5
 * Opraveno chybné zobrazení souvisejících záznamů pro ADB a PIAN.
 * Opraveno chybné zobrazení roku dokumentu u souvisejících záznamů.
