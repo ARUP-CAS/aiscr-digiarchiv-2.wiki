@@ -4,6 +4,12 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v2.1.6
+* Oprava umístění kódu Google Analytics
+* Aktualizace adres mapových podkladů ČÚZK
+* Oprava fungování aktivního prostorového filtru při zavření mapy
+* Oprava zobrazení počtu souvisejících záznamů
+
 # v2.1.5b
 * Zajištění archivace v Zenodo a doplnění DOI.
 
