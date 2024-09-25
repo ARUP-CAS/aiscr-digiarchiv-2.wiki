@@ -6,6 +6,14 @@ Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/ais
 
 # v3.0.0
 * Kompletní přepracování aplikace v souvislosti s nasazením webové AMČR
+* Přepracovaná indexační služba nově využívající repozitář Fedora
+* Integrace OAI-PMH API (viz https://api.aiscr.cz/) nahrazující starší samostatné řešení
+* Přemapování názvů polí v indexu SOLR tak, aby lépe odpovídala zdrojovým datům
+* Nová autentizační služba napojená na autentizační API AMČR
+* Drobné úpravy a vylepšení v souvislosti se změnami AMČR
+* Přesun nápovědy pod https://amcr-help.aiscr.cz/digiarchiv/
+* Opravy chyb zobrazení a zabezpečení
+* Aktualizace užívaných knihoven
 
 # v2.1.6
 * Oprava umístění kódu Google Analytics
