@@ -4,6 +4,23 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v3.0.1
+* Úprava nástroje pro generování náhledů a doplnění všech chybějících náhledů
+* Doplnění správného načítání okresů pro další katastry záznamů
+* Při chybném dotazu nyní aplikace vrátí chybovou hlášku místo nekonečného načítání
+* Možnost reindexovat data od zvoleného data a času
+* Doplnění prokliku na changelog přes číslo verze v zápatí stránky
+* Opravy rozhraní a zobrazení údajů v záznamech
+* Opravy aktualizace navázaných záznamů po editaci v AMČR
+* Oprava odkazu pro reset hesla
+* Opravy filtrů bez bez hesláře
+* Opravy exportů (vč. prostorových dat z mapy)
+* Opravy chování heatmapy
+* Oprava chyby při stahování velkých souborů
+* Oprava chybného zobrazení překladů ve filtrech
+* Oprava chyby zobrazení dokumentů 3D v mapě
+* Opravy zabezpečení
+
 # v3.0.0
 * Kompletní přepracování aplikace v souvislosti s nasazením webové AMČR
 * Přepracovaná indexační služba nově využívající repozitář Fedora
