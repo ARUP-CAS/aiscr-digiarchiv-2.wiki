@@ -4,6 +4,21 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v3.0.2
+* Doplněn endpoint pro stahování souborů na základě odkazů dostupných v OAI-PMH API. Podrobnější dokumentace bude doplněna na web https://api.aiscr.cz/.
+* Odstraněno zpoždění při otevření mapy z konkrétního záznamu a chyba načtení všech prvků mapy až po prvním pohybu.
+* Doplněn progress bar při přípravě exportu pro lepší indikaci aktivity.
+* Opravena chyba zobrazení některých katastrů ve facetové filtraci.
+* Opraven problém s odlišnou aplikací prostorového filtru v mapě a mimo ni.
+* Opravena chyba při otevření mapy přímo z homepage.
+* Vylepšené chování aplikace rychlých filtrů ze seznamu výsledků u mapy.
+* Doplněna informace o nedostupném přihlášení, pokud probíhá odstávka AMČR či je z jiných důvodů přihlášení nefunkční.
+* Do menu doplněn přímý odkaz do správy uživatelského účtu v AMČR pro přihlášeného uživatele.
+* Lepší znázornění směru řazení v nabídce.
+* Oprava chování pro záznamy s velkým množstvím připojených dokumentů.
+* Oprava výpisu citací pro externí zdroje.
+* Aktualizace používaných knihoven a zabezpečení.
+
 # v3.0.1
 * Úprava nástroje pro generování náhledů a doplnění všech chybějících náhledů
 * Doplnění správného načítání okresů pro další katastry záznamů
