@@ -111,6 +111,9 @@ Nekolik konfiguracnich klicu:
         "ident_cely", "datestamp", "entity", "stav", "pristupnost", "entity"
       ],
      "dokument": {
-        "header": [
+        "header": [...]
+        "detail": [...]
+        "facets": [...]
+     }
      ...
 ```
