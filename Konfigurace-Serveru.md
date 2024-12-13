@@ -13,7 +13,7 @@ Nekolik konfiguracnich klicu:
       
 `"solrhost": "http://localhost:8983/solr/"`   URL adresa SOLRu   
   
-`
+```
     "OAI": {
         "baseUrl": "https://api.aiscr.cz"  Zakladni cast URL pro identifikatory v OAI response 
         "metadataPrefixes": ["oai_dc", "oai_amcr"]  Podporovane metadata prefixy
@@ -26,7 +26,8 @@ Nekolik konfiguracnich klicu:
     },
 
     "auth": "https://amcr.aiscr.cz/api/" URL serveru pouzivany pro prihlkaseni uzivatelu
-`   
+```
+ 
 Tady jsou nektere vlastnosti pro indexace z Fedory  
 
 `
@@ -41,7 +42,8 @@ Tady jsou nektere vlastnosti pro indexace z Fedory
 
 `
 Konfiguraci mail pouzivane pro uzivatelskou zpetnou vazbu
-`
+
+```
     "mail": {
         "smtp.host": "mail.arup.cas.cz",
         "smtp.port": 25,
@@ -50,40 +52,52 @@ Konfiguraci mail pouzivane pro uzivatelskou zpetnou vazbu
         "smtp.user": "user",
         "smtp.pwd": "heslo"
     },
-`
+```
    
-`"imagesDir": "/cesta_k_datum/"` Slozka obsahujuci originalni soubory   
-`"thumbsDir": "/cesta_k_nahledum/"`   Slozka obsahujuci generovane nahledy    
+```
+  "imagesDir": "/cesta_k_datum/" Slozka obsahujuci originalni soubory   
 
-`"thesauriDir": "/var/lib/digiarchiv/thesauri/"`  Slozka obsahujici csv soubory pro preklady      
-`"dynamicThumbs": false`  Maji li se generovat nahledy dynamicky, v pripade ze nexistuje. Muze zpusobit zpomaleny serveru pro moc velke soury   
-`"thumbWidth": 100` Sirka nahledu v seznamu vysledku   
-`"thumbHeight": 100` Vyska nahledu v seznamu vysledku   
-`"mediumHeight": 1000` Rozmer nahledu v dialogu prochazeni souboru   
-`"watermark.alpha": 0.5` Uroven pruhlednosti generovaneho watermark  
-`"sessionTimeout": 300` Timeout ve vterinach pro odhalseni uzivatele  
-`"indexSecLevel": "E"` Minimalni pristupnost prihlaseneho uzivatele pro indexaci  
+  "thumbsDir": "/cesta_k_nahledum/"   Slozka obsahujuci generovane nahledy    
 
-`  
-"translations": {  `
-    `"jazyk_dokumentu": {  `  
-      `"heslar": "jazyk_dokumentu",  `  
-      `"label": "caption"  `  
-    `},  `
-    `"typ_dokumentu": {  `  
-      `"heslar": "typ_dokumentu",  `  
-      `"label": "caption"  `  
-    `},  `  
-    `...`  
-  `}   
-`
-Definuje jaky heslar pouzit pro kazde pole   
+  "dynamicThumbs": false`  Maji li se generovat nahledy dynamicky, v pripade ze nexistuje. Muze zpusobit zpomaleny serveru pro moc velke soury   
 
-  "indexFieldsByType": {
-    "dokument": ["ident_cely", "typ_dokumentu", "material_originalu",...],  
-    "akce": [...],   
-    "lokalita": [...],
-    "projekt": [...],   
-    "samostatny_nalez": [...]   
-  }   
-}
+  "thumbWidth": 100 Sirka nahledu v seznamu vysledku   
+
+  "thumbHeight": 100 Vyska nahledu v seznamu vysledku   
+
+  "mediumHeight": 1000 Rozmer nahledu v dialogu prochazeni souboru   
+
+  "watermark.alpha": 0.5 Uroven pruhlednosti generovaneho watermark  
+
+  "sessionTimeout": 300 Timeout ve vterinach pro odhalseni uzivatele  
+
+  "indexSecLevel": "E" Minimalni pristupnost prihlaseneho uzivatele pro indexaci 
+
+  "allowedIP": [""], Seznam IP adres, pro ktere je indexace povolena bez prihlaseni
+
+  "requestInterval": 30  Minimalni povolena doba v sekundach po podavani dalsi soubor
+
+```
+
+ 
+```
+
+Seznam facet, ktere jsou chranene podle urovne pristupnosti uzivatelu
+
+```
+    "securedFacets": [
+        "f_kategorie", "f_pian_zm10", "projekt_chu_lokalizace", "projekt_parcelni_cislo",
+        "projekt_kulturni_pamatka_cislo", "projekt_kulturni_pamatka_popis",
+        "akce_lokalizace_okolnosti", "lokalita_nazev", "f_uzivatelske_oznaceni", 
+        "adb_uzivatelske_oznaceni_sondy", "adb_trat", "adb_cislo_popisne", "adb_parcelni_cislo", "adb_poznamka", 
+        "f_okres", "f_katastr", "adb_vyskovy_bod_typ"],
+```
+
+Mapovani subkategorie dokumentu na home strance
+```
+    "kategoriet": {
+        "HES-001075": "texty",
+        "HES-001076": "texty",
+     ...
+
+```
