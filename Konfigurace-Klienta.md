@@ -42,4 +42,16 @@ Klic `"facets"` urcuje poradi facetu. Vychozi nastaveni je:
 V sekci `"uiVars"` jsou ruzne vlastnosti UI
 `"panelHeightInCard": "36px"` Vyska hlavicku kart, napr. u souvizejicich zaznamu.  
 
+choiceApi reflektuje seznam hodnot ve vybery externich odkazu zaznamu
+``` 
+"choiceApi": [
+    {"label": "api_prefix", "url": "https://api.aiscr.cz/id/", "useParent": true},
+    {"label": "show_in_AMCR", "url": "https://amcr.aiscr.cz/id/", "useParent": false}
+  ],
+```
+
+V sekci `"exportFields"` je konfiguraci pole pro export podle entity
+
+`  "feedBackMaxLength": 4000 ` Maximalni pocet pismen v textu pro zpetnou vazbu
+
       
