@@ -12,6 +12,8 @@ Tento souboru (config.json) musi obsahovat dve hlavni sekce, "server" a "client"
 Nekolik konfiguracnich klicu:
       
 `"solrhost": "http://localhost:8983/solr/"`   URL adresa SOLRu   
+
+**OAI konfigurace**
   
 ```
     "OAI": {
@@ -28,9 +30,9 @@ Nekolik konfiguracnich klicu:
     "auth": "https://amcr.aiscr.cz/api/" URL serveru pouzivany pro prihlkaseni uzivatelu
 ```
  
-Tady jsou nektere vlastnosti pro indexace z Fedory  
+**Tady jsou nektere vlastnosti pro indexace z Fedory**  
 
-`
+```
     "fedora": {
         "api.point": "https://fedora.aiscr.cz/rest/AMCR/"  URL API Fedory
         "search.point": "https://fedora.aiscr.cz/rest/fcr:search?" URL search API Fedory
@@ -40,8 +42,9 @@ Tady jsou nektere vlastnosti pro indexace z Fedory
         "search_fedora_id_prefix": "AMCR/"
     },
 
-`
-Konfiguraci mail pouzivane pro uzivatelskou zpetnou vazbu
+```
+
+**Konfiguraci mail pouzivane pro uzivatelskou zpetnou vazbu**
 
 ```
     "mail": {
@@ -53,8 +56,9 @@ Konfiguraci mail pouzivane pro uzivatelskou zpetnou vazbu
         "smtp.pwd": "heslo"
     },
 ```
-   
+
 ```
+
   "imagesDir": "/cesta_k_datum/" Slozka obsahujuci originalni soubory   
 
   "thumbsDir": "/cesta_k_nahledum/"   Slozka obsahujuci generovane nahledy    
@@ -79,10 +83,8 @@ Konfiguraci mail pouzivane pro uzivatelskou zpetnou vazbu
 
 ```
 
- 
-```
 
-Seznam facet, ktere jsou chranene podle urovne pristupnosti uzivatelu
+**Seznam facet, ktere jsou chranene podle urovne pristupnosti uzivatelu**
 
 ```
     "securedFacets": [
@@ -93,11 +95,22 @@ Seznam facet, ktere jsou chranene podle urovne pristupnosti uzivatelu
         "f_okres", "f_katastr", "adb_vyskovy_bod_typ"],
 ```
 
-Mapovani subkategorie dokumentu na home strance
+**Mapovani subkategorie dokumentu na home strance**
 ```
     "kategoriet": {
         "HES-001075": "texty",
         "HES-001076": "texty",
      ...
 
+```
+
+**Konfigurace pole pro indexace a zobrazeni podle entity**
+```
+   "fields": {
+      "common": [
+        "ident_cely", "datestamp", "entity", "stav", "pristupnost", "entity"
+      ],
+     "dokument": {
+        "header": [
+     ...
 ```
