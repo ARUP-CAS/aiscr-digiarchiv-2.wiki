@@ -73,8 +73,8 @@ Pro nastavení klienta se používá sekce `client`.
 ## E-mailová konfigurace
 ```json
 "mail": {
-    "smtp.host": "mail.arup.cas.cz",
-    "smtp.port": 25,
+    "smtp.host": "xxx",
+    "smtp.port": 1,
     "destMail": "info@amapa.cz",
     "subject": "Digitální archiv AMČR - komentář k záznamu",
     "smtp.user": "user",
