@@ -1,7 +1,7 @@
 ## Výchozí konfigurace
 
 Výchozí konfigurace klienta se nachází zde:  
-[https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/assets/config.json](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/assets/config.json)
+[config.json](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/assets/config.json)
 
 Každý klíč lze přepsat v konfiguračním adresáři mimo aplikaci pomocí souboru `config.json`. Konfigurační adresář lze definovat následujícími způsoby:
 
