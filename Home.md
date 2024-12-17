@@ -1,56 +1,82 @@
-# Digitální Archiv 2.x
+# Dokumentace k aplikaci
 
 ## Instalace
-Aplikace potrebuje nasledujici komponenty:
-### JavaSDK 11. 
-Pro beh tomcatu a SOLRu  
-### SOLR 8.5 . 
-Minimalne pozadovana verze SOLRu je 8.0. Je mozne aktualizovat SOLR v ramci jedne hlavni verze. Pri prechodu na dalsi je potreba reindexovat, pripadne zkontrolovat konfiguraci poli.    
 
-[Konfigurovane cores](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/tree/main/solr), kopirovat do solr_home adresare. Adresar se nachazi, pri vychozi instalace SOLRu v /solr_home/server/solr
-SOLR bezi v standalone mode. Aplikace pouziva 5 cores:  
-  - entities: hlavni index aplikace. Zde jsou indexovane vsechny entities, ktere lze dohledat v rozhrani.
-  - soubor:  obsahuje informaci o souborech   
-  - heslar: pomocni index s informaci heslaru z AMCR API 
-  - translations: index prekladu dat z csv souboru  
-  - favorites: drzi informaci o oblinenich polozkach uzivatelu   
+Aplikace vyžaduje následující komponenty:
 
+### JavaSDK 11
+Pro běh Tomcatu a SOLRu.
 
-### Tomcat 9  
- Aplikace bezi v JAVA kontaineru tomcat. Vyhozi konfigurace maven (pom.xml soubotu) projektu vytvori aplikace v kontextu /amcr, a port 8080. To znamena ze app bude dostupna jako http://localhost:8080/amcr. Toto lze zmenit pomoci "context.name" property v pom.xml
+### SOLR 8.5
+Minimální požadovaná verze SOLRu je 8.0. Je možné aktualizovat SOLR v rámci jedné hlavní verze. Při přechodu na další hlavní verzi je potřeba reindexovat, případně zkontrolovat konfiguraci polí.
 
-### Nodejs
-https://nodejs.org/en/download/  
-Minimalne pozadovana verze je 12.   
-Nodejs je nutno instalovat pro vytvareni jiz renderovane stranek perzistetnich odkazu na serveru.  
-Proces pro generovani renderovanych stranek se spusti, z adresarem webapp ('tomcathome/webapps/amcr') prikazem:
-  node server/main.js http://localhost:8080/amcr/  
-kde posledni parametr obsahuje lokalni url aplikace pod tomcatem
+- [Konfigurované cores](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/tree/main/solr) je nutné zkopírovat do adresáře `solr_home`.
+- Výchozí umístění adresáře `solr_home` je `/solr_home/server/solr`.
+- SOLR běží v `standalone` módu.
+- Aplikace využívá 5 cores:
+  - **entities**: Hlavní index aplikace. Obsahuje všechny entities dostupné v uživatelském rozhraní.
+  - **soubor**: Obsahuje informace o souborech.
+  - **heslar**: Pomocný index s informacemi z AMCR API.
+  - **translations**: Obsahuje překlady dat z CSV souborů.
+  - **favorites**: Obsahuje informace o oblíbených položkách uživatelů.
 
-## Indexace  
-Pro indexace prekladu aplikace pouziva generovane csv soubory dostupne na serveru  
-/api/index/translations  
+### Tomcat 9
+Aplikace běží v JAVA kontejneru Tomcat. Výchozí konfigurace Maven projektu (soubor `pom.xml`) vytvoří aplikaci v kontextu `/amcr` a na portu 8080. Aplikace tedy bude dostupná na adrese:
 
-Pro indexace entit aplikace pouziva OAI API AMCR.
-Full index:  
-/api/index/full  
+```
+http://localhost:8080/amcr
+```
 
-Indexace entit  
-/api/index/entities  
+Toto nastavení lze změnit pomocí vlastnosti `context.name` v souboru `pom.xml`.
 
-Indexace urcite entity  
-/api/index/nazev_entity (napriklad /api/index/dokument)  
+### Node.js
+- Ke stažení: [Node.js](https://nodejs.org/en/download/).
+- Minimální požadovaná verze je 12.
+- Node.js je nutný pro generování předem renderovaných stránek perzistentních odkazů na serveru.
 
-Pro plné nahrazení indexu je třeba připojit příkaz  
+Proces generování renderovaných stránek lze spustit z adresáře `webapp` (např. `tomcathome/webapps/amcr`) pomocí příkazu:
+
+```
+node server/main.js http://localhost:8080/amcr/
+```
+
+Poslední parametr obsahuje lokální URL aplikace v Tomcatu.
+
+---
+
+## Indexace
+
+### Entities
+Pro indexaci entit aplikace využívá API repozitáře Fedora v AMČR.
+
+#### Full index
+```
+/api/index/full
+```
+
+#### Indexace entit
+```
+/api/index/entities
+```
+
+#### Indexace konkrétní entity
+```
+/api/index/<název_entity>
+```
+Příklad: `/api/index/dokument`
+
+### Nahrazení celého indexu
+Pro plné nahrazení indexu připojte příkaz:
+```
 ?clean=true
+```
+
+---
 
 ## Konfigurace
-Pro uplatnění nové konfigurace je nutno zavolat: /config?reset=true
 
-### Server
-
-### Client
-
-
-## Hledani
+Pro uplatnění nové konfigurace je nutné zavolat:
+```
+/config?reset=true
+```
 
