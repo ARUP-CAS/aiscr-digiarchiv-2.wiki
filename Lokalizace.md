@@ -1,5 +1,3 @@
-# Dokumentace lokalizace aplikace
-
 ## Podporované jazykové mutace
 Aplikace podporuje dva jazyky:
 - **Čeština**
