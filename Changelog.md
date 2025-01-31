@@ -4,6 +4,29 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v3.1.0
+* Doplněna lišta pro nastavení nepovinných cookies.
+* Přidána možnost zobrazit základní statistické údaje o jednotlivých záznamech (počty zobrazení a stažení). Sběr dat probíhá od 9. 11. 2024.
+* Komplexní optimalizace mapy a jejího chování.
+* Přidána možnost přístupu ke všem dokumentům pro vybrané organizace (zejména Národní památkový ústav).
+* Doplněna možnost vypsat textovou citaci pomocí tlačítka u každého záznamu.
+* Doplněno automatické vyplňování údajů u komentáře pro přihlášené uživatele.
+* Výstupy OAI-PMH API nově formátovány pomocí šablony do HTML pro snadnější čtení uživatelem.
+* Oprava a sjednocení názvů stránek v prohlížeči.
+* Opraven export prostorových dat.
+* Oprava setů dokument a knihovna_3 v OAI-PMH API.
+* Odstraněny problémy načítáním externích zdrojů s mnoha napojenými záznamy.
+* Sjednocení zobrazených ovládacích tlačítek při zobrazení landing page persistentních odkazů.
+* Oprava zobrazení chybného náhledu, pokud má dokument více souborů.
+* Opravy OAI-PMH API spojené s jeho registrací a validací.
+* Opravy drobných chyb ve vyhledávání.
+* Opravy responzivity a zobrazení webu na mobilních zařízeních.
+* Opravy číslování stránek při stahování přes API endpoint.
+* Oprava stahování souborů přes API endpoint pro Knihovnu 3D.
+* Drobné opravy zobrazení záznamů a údajů o nich.
+* Oprava řazení ve facetě Nález - druh tak, aby byly odlišeny dílčí hesláře pro objekty a předměty.
+* Úpravy backend a indexace dat.
+
 # v3.0.2
 * Doplněn endpoint pro stahování souborů na základě odkazů dostupných v OAI-PMH API. Podrobnější dokumentace bude doplněna na web https://api.aiscr.cz/.
 * Odstraněno zpoždění při otevření mapy z konkrétního záznamu a chyba načtení všech prvků mapy až po prvním pohybu.
