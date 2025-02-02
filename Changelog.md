@@ -6,7 +6,7 @@ Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/ais
 
 # v3.1.0
 * Doplněna lišta pro nastavení nepovinných cookies.
-* Přidána možnost zobrazit základní statistické údaje o jednotlivých záznamech (počty zobrazení a stažení). Sběr dat probíhá od 9. 11. 2024.
+* Přidána možnost zobrazit základní statistické údaje o jednotlivých záznamech (počty zobrazení a stažení).
 * Komplexní optimalizace mapy a jejího chování.
 * Přidána možnost přístupu ke všem dokumentům pro vybrané organizace (zejména Národní památkový ústav).
 * Doplněna možnost vypsat textovou citaci pomocí tlačítka u každého záznamu.
