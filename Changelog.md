@@ -4,6 +4,19 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v3.1.1
+* Celkové odladění chování mapy a odstranění nedostatků předchozí verze.
+* Revize vyhledávání (chování facet i fulltextu).
+* Změny OAI-PMH API, indexace a zobrazení záznamů spojené s novou verzí AMČR (v1.1.0).
+* Oprava problémů s načítáním většího počtu souvisejících záznamů a jejich řazením.
+* Ladění zobrazovaní a chování statistik.
+* Zpětné doplnění statistik od listopadu 2024.
+* Oprava chyby listování v API při využití parametru from.
+* Oprava zobrazení komponent.
+* Oprava filtrace podle vedoucího neidentifikované akce.
+* Opravy zabezpečení a aktualizace knihoven.
+* Revize fungování indexeru a jeho nastavení.
+
 # v3.1.0
 * Doplněna lišta pro nastavení nepovinných cookies.
 * Přidána možnost zobrazit základní statistické údaje o jednotlivých záznamech (počty zobrazení a stažení).
