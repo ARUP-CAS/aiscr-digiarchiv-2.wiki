@@ -4,6 +4,17 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v3.1.2
+* Aplikace si nyní pro přihlášené uživatele pamatuje poslední nastavení řazení a počet záznamů na stránce pro daný typ záznamu.
+* Nově je dostupná faceta "Obvyklé dotazy", kde budou postupně přibývat časté dotazy, které vyžadují komplexnější zadání.
+* Optimalizace a úpravy serverové komunikace pro zamezení časté nedostupnosti aplikace.
+* Oprava chybného překryvu nastavení vrstev v mapě při otevřeném detailu záznamu.
+* Oprava chyby zobrazení navázaných záznamů při zobrazení detailu v mapě.
+* Oprava chyby vyhledávání fulltextem v dalších vedoucích akce.
+* Oprava chyby zobrazení náhledů pro některé dokumenty.
+* Oprava chyby tisku u některých záznamů.
+* Oprava chyby exportu při nedefinovaném typu záznamu.
+
 # v3.1.1
 * Celkové odladění chování mapy a odstranění nedostatků předchozí verze.
 * Revize vyhledávání (chování facet i fulltextu).
