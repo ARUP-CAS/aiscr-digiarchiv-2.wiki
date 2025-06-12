@@ -4,6 +4,20 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v3.1.3
+* Změny OAI-PMH API (v2.2), indexace a zobrazení záznamů spojené s novou verzí AMČR (v1.1.5). Více viz: https://api.aiscr.cz/
+* Oprava chyby exportu z mapy, která vedla k prázdnému exportu.
+* Oprava chyby zobrazení popisků horizontální osy ve statistikách.
+* Oprava chyby zobrazení PIAN s přesností na katastr (skrytí polygonů; viditelný je pouze centroid).
+* Oprava chyby uložení výchozího řazení záznamů.
+* Optimalizace chování mapy při opětovném otevření s již nastaveným mapovým filtrem.
+* Oprava chyby zobrazení PIAN na stránce persistentního odkazu.
+* Skrytí primárního EPSG pro dokumenty, pokud nejsou k dispozici data geometrie.
+* Oprava chyby zobrazení katastrů u projektů.
+* Oprava rozlišování null a false hodnot při vyhledávání.
+* Oprava facety Kraj pro samostatné nálezy.
+* Drobné optimalizace konfiguračních souborů.
+
 # v3.1.2
 * Aplikace si nyní pro přihlášené uživatele pamatuje poslední nastavení řazení a počet záznamů na stránce pro daný typ záznamu.
 * Nově je dostupná faceta "Obvyklé dotazy", kde budou postupně přibývat časté dotazy, které vyžadují komplexnější zadání.
@@ -18,7 +32,7 @@ Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/ais
 # v3.1.1
 * Celkové odladění chování mapy a odstranění nedostatků předchozí verze.
 * Revize vyhledávání (chování facet i fulltextu).
-* Změny OAI-PMH API, indexace a zobrazení záznamů spojené s novou verzí AMČR (v1.1.0).
+* Změny OAI-PMH API (v2.1), indexace a zobrazení záznamů spojené s novou verzí AMČR (v1.1.0). Více viz: https://api.aiscr.cz/
 * Oprava problémů s načítáním většího počtu souvisejících záznamů a jejich řazením.
 * Ladění zobrazovaní a chování statistik.
 * Zpětné doplnění statistik od listopadu 2024.
