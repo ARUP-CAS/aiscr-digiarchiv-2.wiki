@@ -4,6 +4,27 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v4.0.0
+* Kompletní aktualizace Angular, Solr a všech souvisejících komponent (vč. backend) na aktuální verze.
+* Zcela revidovaný design uživatelského rozhraní s využitím nejnovějších knihoven a standardů.
+* Dokumenty nově rozlišovány ikonami podle kategorie, a to v souladu s kategorizací na homepage.
+* Rozšíření popisu zobrazených výsledků v mapě pro snazší orientaci.
+* Doplnění zobrazení aktivních filtrů v seznamu výsledků v mapě.
+* Optimalizace stability aplikace v souvislosti s aktivním vytěžováním a sklízením obsahu.
+* Oprava chyby při mazání aktivních filtrů při využití filtrů z menu Obvyklé dotazy.
+* Oprava chyby v načítání náhledů souvisejících samostatných nálezů v projektech.
+* Oprava chyb v indexaci záznamů, způsobující neaktuálnost některých záznamů.
+* Oprava chyby v zobrazení souvisejících externích zdrojů v mapovém zobrazení, způsobující duplikaci zdroje.
+* Oprava chyby při opakovaném zapnutí a vypnutí zobrazení záznamů v mapě.
+* Oprava chyb vazeb mezi externími zdroji a záznamy, způsobující zobrazování nesprávných údajů.
+* Oprava chyby zabezpečení pro skrývání polohy samostatných nálezů.
+* Početné drobné úpravy a opravy.
+
+## OAI-PMH API (více viz https://api.aiscr.cz/)
+* Pokud není specifikován konkrétní endpoint, nově vždy přesměrovává na nejnovější (aktuálně v2.2).
+* Opravy a doplnění údajů o verzi metadatového schématu v Identify a ListMetadataFormats.
+* Doplnění subsetů pro dílčí hesláře.
+
 # v3.1.3
 * Změny OAI-PMH API (v2.2), indexace a zobrazení záznamů spojené s novou verzí AMČR (v1.1.5). Více viz: https://api.aiscr.cz/
 * Oprava chyby exportu z mapy, která vedla k prázdnému exportu.
