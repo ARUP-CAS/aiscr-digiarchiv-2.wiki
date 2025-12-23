@@ -20,7 +20,7 @@ Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/ais
 * Oprava chyby zabezpečení pro skrývání polohy samostatných nálezů.
 * Početné drobné úpravy a opravy.
 
-## OAI-PMH API (více viz https://api.aiscr.cz/)
+**OAI-PMH API (více viz https://api.aiscr.cz/)**
 * Pokud není specifikován konkrétní endpoint, nově vždy přesměrovává na nejnovější (aktuálně v2.2).
 * Opravy a doplnění údajů o verzi metadatového schématu v Identify a ListMetadataFormats.
 * Doplnění subsetů pro dílčí hesláře.
