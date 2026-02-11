@@ -4,6 +4,26 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v4.0.1
+* Oprava chyby v uplatnění anglických překladů pro heslář krajů.
+* Oprava chyby v načítání souvisejících záznamů pro externí zdroje.
+* Doplnění chybějícího data poslední změny pro PIAN, dokumentační jednotky, komponenty a části dokumentů.
+* Oprava chyby zobrazení odkazů na persistentní stránku u některých typů záznamů.
+* Opravy chyb responsivního chování.
+* Odstranění duplicitního nastavení stránky ve čtečce a optimalizace chování na první a poslední stránce dokumentu.
+* Oprava chyb grafiky při zobrazení souvisejících záznamů u některých persistentních stránek.
+* Oprava chyby indexačního skriptu, způsobující neúplnou indexaci v důsledku nekonzistentního chování repozitáře Fedora.
+* Navrácení informačního sdělení o neexistujícím záznamu na persistentní stránce.
+* Oprava formátování datumů používaných ve filtracích.
+* Oprava ovládání domovské stránky na dotykových zařízeních.
+* Oprava posunu seznamu výsledků při přechodu z domovské stránky na dotykových zařízeních.
+* Oprava problémů s exportem PIAN.
+* Oprava nefunkční filtrace ve facetách podle názvu hesla.
+* Oprava indexace pro neodeslané projekty a smazané záznamy.
+* Úprava chování statistik, nastavení výchozí filtrace a odstranění minimálního data pro dostupnost dat.
+* Oprava skrývání katastrů, kdy se místo prázdné hodnoty vypisovalo "undefined".
+* 
+
 # v4.0.0
 * Kompletní aktualizace Angular, Solr a všech souvisejících komponent (vč. backend) na aktuální verze.
 * Zcela revidovaný design uživatelského rozhraní s využitím nejnovějších knihoven a standardů.
