@@ -22,7 +22,7 @@ Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/ais
 * Oprava indexace pro neodeslané projekty a smazané záznamy.
 * Úprava chování statistik, nastavení výchozí filtrace a odstranění minimálního data pro dostupnost dat.
 * Oprava skrývání katastrů, kdy se místo prázdné hodnoty vypisovalo "undefined".
-* 
+
 
 # v4.0.0
 * Kompletní aktualizace Angular, Solr a všech souvisejících komponent (vč. backend) na aktuální verze.
