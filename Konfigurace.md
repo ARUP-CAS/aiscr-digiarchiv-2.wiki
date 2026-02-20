@@ -2,7 +2,7 @@
 
 Výchozí konfigurace:
 - klienta: [config.json](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/assets/config.json)
-- serveru: [server_config.json](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/resources/cz/inovatika/arup/digiarchiv/web/server_config.json)
+- serveru: [server_config.json](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/resources/cz/inovatika/arup/digiarchiv/web4/server_config.json)
 - generátoru náhledů: [server_config.json](https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/ThumbnailsGenerator/src/main/resources/cz/incad/arup/thumbnailsgenerator/server_config.json)
 
 Každý klíč lze přepsat v konfiguračním adresáři mimo aplikaci pomocí souboru `config.json`. Konfigurační adresář lze definovat následujícími způsoby:
