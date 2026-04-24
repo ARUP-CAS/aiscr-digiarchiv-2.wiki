@@ -16,6 +16,8 @@ Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/ais
 - Oprava chyby při sledování data poslední indexace.
 - Oprava chyby, kdy mapa načítala obsah bez indikace aktivity.
 - Přechod na pevné verze nastavení systémových závislostí a aktualizace knihoven.
+- Úpravy README a dokumentace.
+- Doplnění instrukcí pro AI asistenty.
 
 # v4.0.2
 - Úprava chování automatických aktualizací, doplnění automatizace release procesu a průběžná aktualizace knihoven.
