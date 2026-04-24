@@ -4,6 +4,19 @@ Jednotlivé verze odpovídají oficiálním release v: https://github.com/ARUP-C
 
 Aktuální verze aplikace je vždy evidována v: https://github.com/ARUP-CAS/aiscr-digiarchiv-2/blob/main/web/src/main/ng/src/app/components/footer/footer.component.html
 
+# v4.0.3
+- Nová funkce pro uvedení systému do stavu řízené odstávky.
+- Doplnění filtrační facety "Nález - kategorie"
+- Doplnění možnosti stáhnout CSV s přehledem obsažených záznamů (funkce pro uživatele s oprávněním archiváře).
+- Úprava nastavení oprávnění při přístupu k nálezům přes API (příprava pro novou integraci se systémem Museion).
+- Doplnění copyright informací k mapovým podkladům.
+- Oprava varovných hlášek v mapovém okně při použití Open Street Maps
+- Oprava chyby při načítání napojených externích zdrojů.
+- Oprava výchozího zobrazení statistik.
+- Oprava chyby při sledování data poslední indexace.
+- Oprava chyby, kdy mapa načítala obsah bez indikace aktivity.
+- Přechod na pevné verze nastavení systémových závislostí a aktualizace knihoven.
+
 # v4.0.2
 - Úprava chování automatických aktualizací, doplnění automatizace release procesu a průběžná aktualizace knihoven.
 - Doplnění statistik o počtech záznamů pro archiváře a administrátory.
